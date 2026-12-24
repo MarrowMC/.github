@@ -1,0 +1,17 @@
+name: Other
+description: Docs, packaging, CI, licensing, or anything else.
+title: "[other] "
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Explain the context and desired outcome.
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Versions and environment (if relevant)
+      placeholder: "Repo/Marrow version, OS/arch, hardware, or N/A"

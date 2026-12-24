@@ -1,0 +1,41 @@
+name: Feature request
+description: Propose a new feature, improvement, or missing upstream parity item.
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Repo and Marrow version / commit checked
+      placeholder: "mod v0.0.x (or SHA), Marrow v0.3.2"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and use case
+      description: What is missing or blocked? For ported mods, note the upstream behavior if relevant.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed design
+      description: Smallest clean behavior or API, plus any new Marrow capability required.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Alternatives or related issues (optional)
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and PRs for duplicates.
+          required: true

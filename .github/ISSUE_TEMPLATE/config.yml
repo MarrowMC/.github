@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Core Marrow loader / SDK issues
+    url: https://github.com/MarrowMC/marrow/issues/new/choose
+    about: Report loader, runtime, SDK, CLI, or 26.4.1 host bugs in MarrowMC/marrow.
+  - name: Submit a mod, pack, or shader
+    url: https://marrowmc.com/submit/
+    about: Generate a single-file PR to list your project in MarrowMC/registry.
+  - name: Questions and help (Discord)
+    url: https://discord.gg/Pjcg2AEC5M
+    about: Ask usage questions or get help in the #dev forum on Discord.
+  - name: Documentation
+    url: https://marrowmc.com/docs/quickstart/
+    about: Install steps, guides, and API reference.
