@@ -51,7 +51,7 @@ body:
         - CPU:
         - GPU and driver version:
         - RAM (total / JVM `-Xmx`):
-        - Graphics backend (Vulkan / Metal / OpenGL / unknown) & run mode (windowed / headless / server):
+        - Graphics backend (Vulkan / Metal / unknown) & run mode (windowed / headless / server):
     validations:
       required: true
 
