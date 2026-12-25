@@ -30,4 +30,4 @@
 - [ ] Targets standalone vanilla Minecraft `26.4.1` (no other mod loaders, no stubs, no silent fallbacks).
 - [ ] Added or updated tests (and `///` docs above new `pub` items).
 - [ ] No em dashes, no hardcoded local user paths, no tokens/secrets, and no AI model IDs or codenames.
-- [ ] Any imported upstream code/assets use a verified permissive license (MIT, BSD, Apache-2.0, CC0, Unlicense) with preserved `LICENSE` and attribution.
+- [ ] If importing upstream code/assets into `MarrowMC/marrow` or a `MarrowMC`-maintained unofficial port: verified permissive license (`MIT`, `BSD-2-Clause`, `BSD-3-Clause`, `Apache-2.0`, `CC0-1.0`, `Unlicense`), checked for nested non-permissive assets, preserved `LICENSE` and copyright notices, credited original authors, and labeled as an unofficial port. (For `MarrowMC/registry` submissions from your own repo, use an exact SPDX ID from [`ALLOWED_LICENSES`](https://github.com/MarrowMC/registry#allowed-licenses), including `MPL-2.0`, `LGPL-3.0-only`, `LGPL-3.0-or-later`, `GPL-3.0-only`, or `GPL-3.0-or-later`.)
