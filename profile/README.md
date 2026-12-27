@@ -72,7 +72,7 @@ This page is the single source of truth for what each repository owns, where sha
 | `marrowmc.com` pages, docs, or `site/scripts/gen_registry.ts` | [`MarrowMC/marrow`](https://github.com/MarrowMC/marrow) (`site/`) |
 | P2P tunnel, invites, live shared-pack sync (`together`), or self-hosted UDP `relay` | [`MarrowMC/ligament`](https://github.com/MarrowMC/ligament) |
 | In-game server-join pack sync (`marrow:pack_sync` / `MPS1`) or `marrow sync` verification | [`MarrowMC/marrow`](https://github.com/MarrowMC/marrow) |
-| Desktop launcher UI, instances, accounts, install/update UX, or "send a copy" links | Marrow Launcher (pre-release, private repository; core contributors file issues there, others can use `MarrowMC/marrow` until release) |
+| Desktop launcher UI, instances, accounts, install/update UX, or "send a copy" links | [`MarrowMC/launcher`](https://github.com/MarrowMC/launcher) (pre-release) |
 | Port-specific dupe, recipe, block/item, or UI bug | `MarrowMC/<mod>` (plus `MarrowMC/marrow` if a host/SDK primitive is missing) |
 
 Report security vulnerabilities privately via [MarrowMC/marrow security advisories](https://github.com/MarrowMC/marrow/security/advisories/new), never in a public issue.
