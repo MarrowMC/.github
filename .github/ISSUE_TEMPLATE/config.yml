@@ -12,3 +12,6 @@ contact_links:
   - name: Documentation
     url: https://marrowmc.com/docs/quickstart/
     about: Install steps, guides, and API reference.
+  - name: Report a security vulnerability
+    url: https://github.com/MarrowMC/marrow/security/advisories/new
+    about: Privately report security bugs, remote crashes, or DoS findings for any MarrowMC repository.
